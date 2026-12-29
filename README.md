@@ -85,11 +85,6 @@ I build modern, responsive, and scalable websites, web applications, and AI-powe
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sohranikhan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohranikhan&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Sohranikhan&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 
